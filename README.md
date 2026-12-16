@@ -1,6 +1,37 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,40:102B50,100:087EAA&height=200&section=header&text=Muhammad%20Abdullah%20Iqbal&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20DevOps%20Engineer%20%7C%20Computer%20Science%20Student&descAlignY=60&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:050B18,50:0B2850,100:087EAA&text=Muhammad%20Abdullah%20Iqbal&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=ASPIRING%20DEVOPS%20ENGINEER&descSize=17&descAlignY=65&stroke=00D9FF&strokeWidth=1"/>
+
+<br/>
+
+<h3>Cloud Infrastructure • DevOps • Automation</h3>
+
+<p>
+  Building practical solutions and exploring modern technologies.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LOCATION-Karachi%2C%20Pakistan-0B2850?style=flat-square&labelColor=080D18"/>
+  <img src="https://img.shields.io/badge/EDUCATION-BS%20Computer%20Science-087EAA?style=flat-square&labelColor=080D18"/>
+</p>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/muhammadabdullahiqbal/">
+  <img src="https://img.shields.io/badge/LINKEDIN-00A8E8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/abdullahiqbal0995-droid">
+  <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=550&lines=Learning+Linux+%26+Cloud+Technologies;Exploring+Docker+%26+CI%2FCD;Building+My+DevOps+Journey+One+Step+At+A+Time"/>
+
+</div>
+
+---
 
 ### BUILD • AUTOMATE • DEPLOY • SCALE
 
