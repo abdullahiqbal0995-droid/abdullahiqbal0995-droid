@@ -132,6 +132,22 @@ Academic projects focused on implementing data structures and solving computatio
 
 ---
 
+## 🌐 MY PORTFOLIO
+
+<div align="center">
+
+### Explore My Personal Portfolio
+
+A showcase of my skills, projects, learning journey, and passion for DevOps and Cloud Technologies.
+
+<a href="https://abdullahiqbal0995-droid.github.io/abdullah-portfolio/">
+  <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio"/>
+</a>
+
+</div>
+
+---
+
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
