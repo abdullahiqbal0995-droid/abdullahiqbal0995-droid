@@ -1,127 +1,132 @@
-<!-- ================= HEADER ================= -->
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,40:102B50,100:087EAA&height=200&section=header&text=Muhammad%20Abdullah%20Iqbal&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20DevOps%20Engineer%20%7C%20Computer%20Science%20Student&descAlignY=60&descSize=16"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:332000,100:FF9900&height=200&section=header&text=Muhammad%20Abdullah%20Iqbal&fontSize=38&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Aspiring%20DevOps%20Engineer%20%7C%20Computer%20Science%20Student&descSize=15&descAlignY=60" width="100%"/>
+### BUILD • AUTOMATE • DEPLOY • SCALE
 
-### BS Computer Science | University of Karachi '28
+📍 Karachi, Pakistan | 🎓 University of Karachi '28
 
-📍 Karachi, Pakistan
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-orange?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadabdullahiqbal/)
-[![GitHub](https://img.shields.io/badge/GITHUB-Portfolio-black?style=for-the-badge&logo=github)](https://github.com/abdullahiqbal0995-droid)
+<a href="https://www.linkedin.com/in/muhammadabdullahiqbal/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/abdullahiqbal0995-droid">
+<img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+## 👨‍💻 ABOUT ME
 
 ```bash
 abdullah@github:~$ whoami
 
 Muhammad Abdullah Iqbal
 BS Computer Science Student
-Karachi, Pakistan
 Aspiring DevOps Engineer
+Karachi, Pakistan
 ```
 
-I am a Computer Science student at the University of Karachi, passionate about technology, automation, and building practical solutions.
+I am a Computer Science student at the **University of Karachi**, passionate about technology, automation, and building practical software solutions.
 
-Currently, I am developing my skills in Linux, Python, Git, and software development while exploring the world of DevOps and Cloud Infrastructure.
+My primary interests are **DevOps, Cloud Infrastructure, Automation, and Distributed Systems.**
 
-**My interests:**
-- ☁️ DevOps & Cloud Infrastructure
-- 🐧 Linux System Administration
-- 🔄 CI/CD & Automation
-- 🐍 Python Programming
-- 💻 Software Development
-- 🌐 Distributed Systems
-
-My goal is to become an industry-ready engineer by continuously learning, experimenting, and building real-world projects.
+- 🎓 Pursuing BS Computer Science.
+- ☁️ Exploring DevOps and Cloud Computing.
+- 🐧 Learning Linux and System Administration.
+- 🐍 Practicing Python Programming.
+- 🔄 Interested in CI/CD and Automation.
+- 🚀 Focused on developing industry-ready skills.
 
 ---
 
-## ◈ TECH STACK
+## 🛠️ TECH STACK
 
 <div align="center">
 
-### Programming Languages
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,python,cs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,cs&theme=dark"/>
 
-### Tools & Development
+**Tools & Technologies**
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark"/>
 
-### Exploring Next
+**Exploring Next**
 
-<img src="https://skillicons.dev/icons?i=docker,aws,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,aws,bash&theme=dark"/>
 
 </div>
 
 ---
 
-## ◈ CURRENTLY LEARNING
+## 📚 CURRENTLY LEARNING
 
-```yaml
-current_focus:
-  - Linux Fundamentals
-  - Python Programming
-  - Git & GitHub
-
-upcoming:
-  - Docker & Containerization
-  - CI/CD Pipelines
-  - Cloud Computing
-  - Infrastructure Automation
-```
+| Technology | Learning Focus |
+|:---|:---|
+| Linux | Fundamentals & Administration |
+| Python | Programming & Automation |
+| Git & GitHub | Version Control |
+| Docker | Containerization |
+| Cloud Computing | Infrastructure Fundamentals |
+| CI/CD | Pipeline Automation |
 
 ---
 
-## ◈ FEATURED PROJECTS
+## 🚀 FEATURED PROJECTS
 
 ### 01. Imtiaz Queue Simulator
 
-A supermarket queue simulation application built using C#.
+A supermarket queue simulation application developed using C#.
 
-- Queue management and customer simulation
-- Multiple queueing models
-- Performance metrics and analytical calculations
-- Server utilization and customer waiting-time analysis
+- Multiple queueing models.
+- Customer arrival and service simulation.
+- Queue performance calculations.
+- Server utilization analysis.
+- Simulation history and dashboard.
 
-**Tech:** C# | Queueing Theory | Simulation
+**Technologies:** C# · Queueing Theory · Simulation
 
 ### 02. Data Structures & Algorithms Projects
 
-Academic projects focused on implementing data structures and algorithms through practical problem-solving.
+Academic projects focused on implementing data structures and solving computational problems.
 
-**Tech:** C++ | Graphs | Algorithms | Data Structures
+- Graph algorithms.
+- Searching and sorting.
+- Algorithm implementation.
+- Problem-solving using C++.
+
+**Technologies:** C++ · Data Structures · Algorithms
 
 ---
 
-## ◈ GITHUB STATISTICS
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahiqbal0995-droid&show_icons=true&theme=dark&bg_color=0d1117&title_color=ff9900&icon_color=ff9900&text_color=ffffff&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahiqbal0995-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00D9FF&icon_color=168BFF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahiqbal0995-droid&layout=compact&theme=dark&bg_color=0d1117&title_color=ff9900&text_color=ffffff&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahiqbal0995-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00D9FF"/>
 
 </div>
 
 ---
 
-## ◈ CONNECT WITH ME
+## 🤝 CONNECT WITH ME
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Abdullah%20Iqbal-FF9900?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadabdullahiqbal/)
+<a href="https://www.linkedin.com/in/muhammadabdullahiqbal/">
+<img src="https://img.shields.io/badge/LinkedIn-Muhammad_Abdullah_Iqbal-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-abdullahiqbal0995--droid-111111?style=for-the-badge&logo=github)](https://github.com/abdullahiqbal0995-droid)
+<a href="https://github.com/abdullahiqbal0995-droid">
+<img src="https://img.shields.io/badge/GitHub-abdullahiqbal0995--droid-161B22?style=for-the-badge&logo=github"/>
+</a>
 
 ### "Learning. Building. Automating. Improving."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:111111&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:087EAA,50:102B50,100:080D18&height=110&section=footer"/>
 
 </div>
