@@ -6,9 +6,7 @@
 
 <h3>Cloud Infrastructure • DevOps • Automation</h3>
 
-<p>
-  Building practical solutions and exploring modern technologies.
-</p>
+<p>Building practical solutions and exploring modern technologies.</p>
 
 <p>
   <img src="https://img.shields.io/badge/LOCATION-Karachi%2C%20Pakistan-0B2850?style=flat-square&labelColor=080D18"/>
@@ -23,6 +21,10 @@
 &nbsp;
 <a href="https://github.com/abdullahiqbal0995-droid">
   <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://abdullahiqbal0995-droid.github.io/index.html">
+  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -43,8 +45,9 @@
 <a href="https://github.com/abdullahiqbal0995-droid">
 <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-</div>
+<a href="https://abdullahiqbal0995-droid.github.io/index.html">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 ---
 
@@ -140,7 +143,7 @@ Academic projects focused on implementing data structures and solving computatio
 
 A showcase of my skills, projects, learning journey, and passion for DevOps and Cloud Technologies.
 
-<a href="https://abdullahiqbal0995-droid.github.io/abdullah-portfolio/">
+<a href="https://abdullahiqbal0995-droid.github.io/index.html">
   <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio"/>
 </a>
 
